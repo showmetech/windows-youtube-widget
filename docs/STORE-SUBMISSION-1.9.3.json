@@ -1,0 +1,28 @@
+{
+  "version": "1.9.3",
+  "sourceCommit": "4f79d67a543028b9fd7f131c6957c1bf5251809c",
+  "productId": "9N7BTV6J630T",
+  "submissionId": "1152921505702432980",
+  "submittedOn": "2026-12-02",
+  "state": "submitted",
+  "certification": "pending Microsoft approval",
+  "observedStatus": "In certification",
+  "displayName": "SMT Video Widget",
+  "route": "Partner Center manual resubmission",
+  "architectures": [
+    "x64",
+    "x86",
+    "arm64"
+  ],
+  "bundleSha256": "9023B69E8034BAC5D808D62D663BF3022465A6FD89D690219DAA7414C88654AF",
+  "publishesAfterApproval": true,
+  "firstPublicationComplete": false,
+  "restrictedCapabilitiesApproval": "not approved; reconsideration requested",
+  "workflowStoreReceipt": "blocked-onboarding refers to skipped automatic submission, not this later manual resubmission",
+  "changes": [
+    "Product name changed to SMT Video Widget in EN/PT listings and package",
+    "Expanded unvirtualizedResources rationale and public support URL",
+    "Per-app website/support URL; no telephone/address",
+    "Replaced 1.8.4 with validated 1.9.3 bundle"
+  ]
+}
