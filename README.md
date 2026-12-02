@@ -1,4 +1,4 @@
-# SMT YouTube Widget para Windows
+# SMT Video Widget para Windows
 
 Player flutuante com recomendações da conta conectada no YouTube pelo Chrome, transferência no ponto atual e controles de reprodução. Fica na bandeja, com atalho na área de trabalho e inicialização opcional com o Windows.
 

@@ -1,5 +1,5 @@
 #ifndef AppVersion
- #define AppVersion "1.9.2"
+ #define AppVersion "1.9.3"
 #endif
 #ifndef TargetArchitecture
  #define TargetArchitecture "x64"
@@ -9,7 +9,7 @@
 #endif
 [Setup]
 AppId={{1E53A5FD-8245-4EB8-9689-94653316E765}
-AppName=SMT YouTube Widget
+AppName=SMT Video Widget
 AppVersion={#AppVersion}
 AppPublisher=Showmetech
 AppPublisherURL=https://showmetech.github.io/windows-youtube-widget/
@@ -42,6 +42,7 @@ Type: files; Name: "{app}\Assets\App-*.ico"
 Type: files; Name: "{app}\player-suite.log"
 Type: files; Name: "{app}\suite-verification.json"
 Type: files; Name: "{app}\tests.json"
+Type: files; Name: "{app}\WindowsYouTubeWidget.pre-diagnostic.dll"
 Type: files; Name: "{app}\native-host.diagnostic-backup.json"
 Type: files; Name: "{app}\.widget-activation-state.json"
 [Registry]
@@ -49,10 +50,10 @@ Root: HKCU; Subkey: "Software\Microsoft\Windows\CurrentVersion\Run"; ValueName: 
 Root: HKCU; Subkey: "Software\Google\Chrome\NativeMessagingHosts\com.bruno.youtube_widget"; Flags: uninsdeletekey
 Root: HKCU; Subkey: "Software\Microsoft\Edge\NativeMessagingHosts\com.bruno.youtube_widget"; Flags: uninsdeletekey
 [Icons]
-Name: "{group}\SMT YouTube Widget"; Filename: "{app}\WindowsYouTubeWidget.exe"; IconFilename: "{app}\Assets\App-{#AppVersion}.ico"
-Name: "{autodesktop}\SMT YouTube Widget"; Filename: "{app}\WindowsYouTubeWidget.exe"; IconFilename: "{app}\Assets\App-{#AppVersion}.ico"
+Name: "{group}\SMT Video Widget"; Filename: "{app}\WindowsYouTubeWidget.exe"; IconFilename: "{app}\Assets\App-{#AppVersion}.ico"
+Name: "{autodesktop}\SMT Video Widget"; Filename: "{app}\WindowsYouTubeWidget.exe"; IconFilename: "{app}\Assets\App-{#AppVersion}.ico"
 [Run]
-Filename: "{app}\WindowsYouTubeWidget.exe"; Description: "Abrir SMT YouTube Widget"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\WindowsYouTubeWidget.exe"; Description: "Abrir SMT Video Widget"; Flags: nowait postinstall skipifsilent
 [UninstallDelete]
 Type: files; Name: "{app}\native-host.json"
 Type: files; Name: "{localappdata}\WindowsYouTubeWidget\NativeMessaging\native-host.json"
@@ -120,6 +121,8 @@ begin
  if CurStep = ssPostInstall then begin
   RemoveOldVersionedIcons();
   RemoveOwnedLegacyShortcut(ExpandConstant('{group}\YouTube Widget.lnk'));
+  RemoveOwnedLegacyShortcut(ExpandConstant('{group}\SMT YouTube Widget.lnk'));
+  RemoveOwnedLegacyShortcut(ExpandConstant('{autodesktop}\SMT YouTube Widget.lnk'));
   RemoveOwnedLegacyShortcut(ExpandConstant('{autodesktop}\YouTube Widget.lnk'));
   if not Exec(ExpandConstant('{app}\WindowsYouTubeWidget.exe'), '--register-native-host', '', SW_HIDE, ewWaitUntilTerminated, Code) or (Code <> 0) then
    RaiseException('Não foi possível registrar a conexão local com o navegador.');

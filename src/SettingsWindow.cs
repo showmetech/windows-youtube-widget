@@ -24,7 +24,7 @@ public sealed partial class MainWindow {
  void ToggleSettings(){if(PanelVisible)CloseSettings();else ShowSettings();}
  internal void ShowSettings(){
   Touch();if(PanelVisible){if(panelDismissing){panelReveal?.Dispose();panelDismissing=false;}settingsWindow!.Activate();return;}
-  settingsWindow=new Window{Title="Configurações · SMT YouTube Widget",Owner=this,Width=780,Height=560,WindowStyle=WindowStyle.None,AllowsTransparency=true,Background=Brushes.Transparent,ResizeMode=ResizeMode.NoResize,ShowInTaskbar=false,FontFamily=FontFamily,FontSize=14,UseLayoutRounding=true,SnapsToDevicePixels=true,Topmost=prefs.AlwaysOnTop};
+  settingsWindow=new Window{Title="Configurações · SMT Video Widget",Owner=this,Width=780,Height=560,WindowStyle=WindowStyle.None,AllowsTransparency=true,Background=Brushes.Transparent,ResizeMode=ResizeMode.NoResize,ShowInTaskbar=false,FontFamily=FontFamily,FontSize=14,UseLayoutRounding=true,SnapsToDevicePixels=true,Topmost=prefs.AlwaysOnTop};
   settingsWindow.SetResourceReference(ForegroundProperty,"Ink");
   settingsSurface=new Border{CornerRadius=new(8),BorderThickness=new(1)};settingsSurface.SetResourceReference(Border.BorderBrushProperty,"BorderLine");settingsWindow.Content=settingsSurface;
   var root=new Grid();root.RowDefinitions.Add(new(){Height=GridLength.Auto});root.RowDefinitions.Add(new());root.RowDefinitions.Add(new(){Height=GridLength.Auto});settingsSurface.Child=root;

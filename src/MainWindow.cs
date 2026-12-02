@@ -44,7 +44,7 @@ public sealed partial class MainWindow:Window {
  internal bool Animate=>prefs.Animations&&SystemParameters.ClientAreaAnimation;
  public MainWindow(string[] args) {
   prefs.ExpandedPlayer=true;
-  this.args=args;Title="SMT YouTube Widget";Width=640;Height=439;MinWidth=1;MinHeight=1;
+  this.args=args;Title="SMT Video Widget";Width=640;Height=439;MinWidth=1;MinHeight=1;
   WindowStyle=WindowStyle.None;AllowsTransparency=true;Background=Brushes.Transparent;ResizeMode=ResizeMode.NoResize;
   ShowInTaskbar=false;FontFamily=new("Segoe UI Variable, Segoe UI");FontSize=14;UseLayoutRounding=true;SnapsToDevicePixels=true;
   SetResourceReference(ForegroundProperty,"Ink");surface.SetResourceReference(Border.BorderBrushProperty,"BorderLine");Content=surface;

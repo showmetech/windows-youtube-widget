@@ -1,3 +1,10 @@
+# SMT Video Widget 1.9.3
+
+Nome atualizado por aprovação do titular, preservando identidade do pacote, dados e conexão do navegador. Atalhos antigos próprios são substituídos pelos novos. Remove a DLL legada de diagnóstico identificada na atualização anterior.
+
+Nova submissão da Microsoft Store depende da revisão do nome e da capacidade unvirtualizedResources. Publicação ainda não aprovada. Windows 10 build 19041+ e Windows 11; x64, x86 e ARM64. Execução física ARM64/Windows 10 separado ainda não validada.
+
+---
 # 1.9.2
 
 - Usa seletores de tema e opacidade em configurações estreitas ou com texto ampliado, mantendo rótulos legíveis e foco visível.
@@ -97,7 +104,6 @@ Microsoft Store publication is blocked while the existing Showmetech company acc
 Chrome recommendations/handoff require the companion extension and the user's own signed-in YouTube session. Private videos, age/region restrictions, videos that disallow embedding and Windows S mode are not supported by this embedded player.
 
 The GitHub EXE installer is not Authenticode-signed. Store MSIX packages require the exact existing Partner Center product identity and Microsoft certification.
-
 
 
 
